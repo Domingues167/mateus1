@@ -889,22 +889,50 @@ img {
 }
 
 @media (max-width: 768px) {
+    :root {
+        --section-gap: 80px;
+    }
+    
     .nav-list, .nav-actions > .btn-gold-outline { display: none; }
     .mobile-toggle { display: block; }
     
     .hero-wrapper {
         grid-template-columns: 1fr;
         padding-top: 60px;
+        gap: 40px;
     }
+
+    .hero-title { font-size: 2.8rem; }
     
     .hero-visual {
         margin-top: 20px;
+    }
+
+    .hero-image-container {
+        padding-right: 20px;
+        padding-bottom: 20px;
+    }
+
+    .image-accent-border {
+        top: 20px;
+        left: 20px;
+    }
+    
+    .floating-badge {
+        bottom: 20px;
+        left: -10px;
+        padding: 15px;
+    }
+    
+    .treatment-visual img {
+        height: 350px;
     }
     
     .scroll-indicator { display: none; }
     
     .excellence-grid, .about-grid {
         grid-template-columns: 1fr;
+        gap: 50px;
     }
     
     .excellence-stats {
@@ -912,26 +940,45 @@ img {
         border-top: 1px solid var(--clr-border);
         padding-left: 0;
         padding-top: 40px;
-        flex-direction: row;
-        justify-content: space-between;
+        flex-direction: column;
+        gap: 30px;
     }
 
     .cta-box {
-        padding: 60px 30px;
+        padding: 40px 20px;
     }
 
     .cta-content h2 {
-        font-size: 2.5rem;
+        font-size: 2rem;
     }
 
     .btn-whatsapp-massive {
         font-size: 0.9rem;
-        padding: 18px 30px;
+        padding: 15px 20px;
+        width: 100%;
+        text-align: center;
     }
     
     .footer-top {
         flex-direction: column;
         align-items: flex-start;
-        gap: 40px;
+        gap: 30px;
+    }
+
+    .glass-card { 
+        padding: 30px 20px; 
+    }
+    
+    .treatment-info h3 {
+        font-size: 2rem;
+    }
+    
+    .about-image-wrapper {
+        padding-left: 15px;
+        padding-top: 15px;
+    }
+    
+    .about-frame {
+        transform: translate(-10px, -10px);
     }
 }
